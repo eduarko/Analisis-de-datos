@@ -50,6 +50,6 @@ Tomé las 15,132 filas como si fueran solo de 2025. Era el total de los dos año
 - [ ] Reporte
 - [ ] Seguridad por región
 
-## En mis palabras
+## Reflexión
 _(¿Dónde usarías esto en el trabajo?)_
 Lo utilizaría para consolidar rápidamente los archivos de una carpeta , en lugar de abrir archivo por archivo y consolidarlos en un mismo excel de forma manual
